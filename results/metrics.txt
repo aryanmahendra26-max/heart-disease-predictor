@@ -1,0 +1,62 @@
+
+============================================================
+DATA SUMMARY
+============================================================
+Shape: 303 rows x 14 columns
+Missing values per column:
+age         0
+sex         0
+cp          0
+trestbps    0
+chol        0
+fbs         0
+restecg     0
+thalach     0
+exang       0
+oldpeak     0
+slope       0
+ca          4
+thal        2
+target      0
+Class counts:
+target
+0    164
+1    139
+
+============================================================
+CROSS-VALIDATION RESULTS (train set only)
+============================================================
+logistic_regression:
+  accuracy: mean=0.8264, std=0.0172
+  precision: mean=0.8441, std=0.0337
+  recall: mean=0.7652, std=0.0547
+  f1: mean=0.8007, std=0.0260
+  roc_auc: mean=0.8960, std=0.0148
+
+random_forest:
+  accuracy: mean=0.8139, std=0.0143
+  precision: mean=0.8295, std=0.0436
+  recall: mean=0.7557, std=0.0756
+  f1: mean=0.7867, std=0.0267
+  roc_auc: mean=0.8841, std=0.0305
+
+============================================================
+TEST SET EVALUATION
+============================================================
+Selected model: logistic_regression
+Train size: 242, Test size: 61
+
+Classification report:
+              precision    recall  f1-score   support
+
+  no_disease       0.93      0.82      0.87        33
+     disease       0.81      0.93      0.87        28
+
+    accuracy                           0.87        61
+   macro avg       0.87      0.87      0.87        61
+weighted avg       0.88      0.87      0.87        61
+
+Confusion matrix:
+  27  6
+  2  26
+ROC-AUC: 0.9513
